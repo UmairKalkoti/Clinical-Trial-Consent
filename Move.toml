@@ -1,0 +1,15 @@
+[package]
+name = "Clinical-Trial-Consent"
+version = "1.0.0"
+authors = []
+
+[addresses]
+MyModule= "0xa0a13f47f26aabea32727f7a64ddfa154df73b19ab624c076fad2babe945c98a" 
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "mainnet"
+subdir = "aptos-framework"
+
+[dev-dependencies]
